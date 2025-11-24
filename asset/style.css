@@ -1,0 +1,39 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", sans-serif;
+}
+html ,body{
+  overflow-x: hidden;
+  height: 100%;
+  width: 100vw;
+  font-family: "Roboto", sans-serif;
+
+}
+
+        .bg-primary-top { background-color: #084FAD}
+        .bg-navy { background-color: #071B59  }
+        .text-custom-blue { color: #084FAD  }
+        .text-custom-dark { color: #474748  }
+        .text-footer-head { color: #FFFFFF  }
+        .text-footer-link { color: #cccccc  }
+        footer { background-color: #071B59; }
+        .nav-link.active { font-weight: bold; }
+        .review{
+          background-color: #EDF7FF;
+
+        }
+        .btn-pay{
+          border: 1px solid #FFFFFF;
+          color: #FFFFFF;
+          border-radius: 5px;
+        }
+        .desc{
+          background-color: #E7F1FE;
+        }
+      
+        .main-content { padding-top: 1rem; }
+
+      .enquiry-box{
+        background: linear-gradient(to right, blue,rgb(200, 204, 238));
+      }
